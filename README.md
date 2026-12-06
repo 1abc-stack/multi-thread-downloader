@@ -1,9 +1,9 @@
 # 多线程下载器 · Multi-Thread Downloader
 
-**版本 Version：v1.00.00.00**
+**版本 Version：v1.00.00.13**
 **包名 Package：com.copilot.mtdownloader**
 **平台 Platform：Android 7.0+（minSdk 24 / targetSdk 34）**
-**体积 Size：约 60 KB**
+**体积 Size：约 67 KB**
 
 ---
 
@@ -13,6 +13,7 @@
 
 ### 主要功能
 - **多协议链接**：普通直链、QQ 闪传、百度/阿里/夸克等国内网盘、Google Drive / Dropbox / OneDrive 国外网盘、GitHub 加速线路、B站/抖音/YouTube 等视频链接
+- **网页资源寻找**：输入网页地址，抓取页面中的图片/视频/音频/文件直链，列表展示后点选即下载（纯 HTTP 抓取，不依赖第三方 API）
 - **多线程加速**：HTTP Range 分段并发，最高 2048 线程；智能加速按文件大小自动选线程数；失败自动续段重试
 - **资源探测**：下载前探测文件大小、类型、是否支持分段
 - **视频解析**：视频链接解析出直链后多线程下载；遇到站点验证码可弹窗输入后重试
@@ -40,6 +41,7 @@ Multi-Thread Downloader is a lightweight Android downloader that splits files in
 
 ### Key Features
 - **Multiple link types**: direct links, QQ Flash Transfer, major Chinese cloud drives, Google Drive / Dropbox / OneDrive, GitHub with mirror acceleration, and video links from Bilibili / Douyin / YouTube
+- **Web resource finder**: enter a web page URL to extract image/video/audio/file direct links, list them and download by tapping (pure HTTP parsing, no third-party API)
 - **Multi-thread acceleration**: HTTP Range segmented concurrent download, up to 2048 threads; smart mode auto-picks thread count by file size; auto-resume on failed chunks
 - **Resource probe**: inspect file size, type and range support before downloading
 - **Video parsing**: resolve video links to direct URLs, then download in parallel; in-app captcha prompt when the site requests verification
