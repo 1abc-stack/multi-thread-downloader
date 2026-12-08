@@ -22,13 +22,6 @@
 - **三语界面**：中文 / English / 日本語，界面内一键切换
 - **合规保护**：首次启动免责声明（阅读 5 秒后方可同意）、视频解析前风险确认
 
-### 技术特点
-- 纯 Java 平台 API，无第三方 SDK
-- 每个分段独立文件句柄，RandomAccessFile 定位写入
-- greenvideo 接口 RSA + AES 混合加密客户端（纯 JDK 实现）
-- 固定签名，支持覆盖安装更新
-- R8 代码压缩与混淆（minify 已启用）
-
 ### 使用提示
 - 本站解析依赖第三方公开服务，可用性由其决定
 - 请仅用于个人合法用途：有权内容备份、公开素材保存、学习研究；请勿传播侵权内容、去水印搬运或商用
@@ -49,13 +42,6 @@ Multi-Thread Downloader is a lightweight Android downloader that splits files in
 - **Download management**: history (link/path/size/time), download folder browser & cleaner, video-to-M4A audio extraction, image preview
 - **Trilingual UI**: Chinese / English / Japanese, switchable in-app
 - **Compliance safeguards**: first-run disclaimer (5-second wait before acceptance) and risk confirmation before video parsing
-
-### Technical Highlights
-- Pure Java with platform APIs, no third-party SDKs
-- Independent file handle per segment with RandomAccessFile offset writes
-- RSA + AES hybrid encryption client for the greenvideo API (pure JDK implementation)
-- Fixed signing key for seamless in-place upgrades
-- R8 code shrinking enabled
 
 ### Notes
 - Link parsing relies on third-party public services; availability depends on them
